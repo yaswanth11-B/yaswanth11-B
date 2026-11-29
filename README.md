@@ -1,243 +1,126 @@
-<div align="center">
+# Hi, I'm Badireddy Yaswanth 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,45:0F766E,75:0891B2,100:0B1120&height=240&section=header&text=BADIREDDY%20YASWANTH&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20CSE%20Student&descAlignY=58&descSize=18&descColor=CCFBF1"/>
+### Computer Science Undergraduate | Aspiring Software Engineer
 
-<br>
+I'm a Computer Science and Engineering student at Sasi Institute of Technology & Engineering, graduating in 2027.
 
-<a href="https://github.com/yaswanth11-B">
-<img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+I'm interested in software development, full-stack applications, Android development, database systems, Linux, automation and AI integration.
 
-<a href="https://www.linkedin.com/in/badireddy-yaswanth-82799635">
-<img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+I enjoy exploring how different software components work together and turning practical problems into functional applications.
 
-<a href="mailto:yaswanth.badireddy@sasi.ac.in">
-<img src="https://img.shields.io/badge/Email-0891B2?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=yaswanth11-B&label=PROFILE+VIEWS&color=0F766E&style=for-the-badge"/>
-
-</div>
+Currently, I'm strengthening my programming fundamentals, data structures, backend development and debugging skills through hands-on projects.
 
 ---
 
-<div align="center">
+## 👨‍💻 About Me
 
-# 👋 Hello, I'm Yaswanth
-
-### 💻 Aspiring Software Engineer
-### 🎓 Computer Science Engineering Student
-### 📱 Flutter Developer
-### 🐍 Java & Python Programmer
-
-</div>
-
----
-
-## 🧑‍💻 About Me
-
-I'm **Badireddy Yaswanth**, an aspiring software engineer currently pursuing
-**B.Tech in Computer Science and Engineering** at **Sasi Institute of Technology & Engineering**.
-
-I enjoy building practical applications, developing responsive interfaces,
-and exploring modern software technologies.
-
-- 🎓 B.Tech in Computer Science & Engineering
-- 📊 CGPA: **8.03 / 10**
-- 💻 Java & Python programmer
-- 📱 Flutter application developer
-- 🌐 Web development enthusiast
-- 🧩 Strong problem-solving skills
-- 🚀 Passionate about learning and building real-world solutions
+- 🎓 B.Tech in Computer Science and Engineering
+- 📊 CGPA: 8.03/10
+- 🎓 Diploma in Computer Engineering — Godavari Institute of Engineering & Technology
+- 💻 Experience through internships and technical training in Web Development, Full-Stack Development and Generative AI
+- 🔍 Interested in application architecture, system integration and technical troubleshooting
+- 🚀 Building personal software projects and experimenting with emerging technologies
+- 🤝 Open to entry-level Software Engineering opportunities
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technical Skills & Exposure
 
-### Programming Languages
+**Programming Languages**
 
-<p>
-<img src="https://img.shields.io/badge/Java-0B1120?style=for-the-badge&logo=openjdk&logoColor=F97316"/>
-<img src="https://img.shields.io/badge/Python-0B1120?style=for-the-badge&logo=python&logoColor=3776AB"/>
-<img src="https://img.shields.io/badge/Dart-0B1120?style=for-the-badge&logo=dart&logoColor=0175C2"/>
-</p>
+Java · Python · JavaScript · TypeScript · SQL · Dart
 
-### Web Development
+**Web Development**
 
-<p>
-<img src="https://img.shields.io/badge/HTML5-0B1120?style=for-the-badge&logo=html5&logoColor=E34F26"/>
-<img src="https://img.shields.io/badge/CSS3-0B1120?style=for-the-badge&logo=css3&logoColor=1572B6"/>
-</p>
+HTML · CSS · React · Next.js · Tailwind CSS
 
-### Mobile Development
+**Mobile Development**
 
-<p>
-<img src="https://img.shields.io/badge/Flutter-0B1120?style=for-the-badge&logo=flutter&logoColor=54C5F8"/>
-</p>
+Android SDK · Flutter · Android Studio
 
-### Tools
+**Databases**
 
-<p>
-<img src="https://img.shields.io/badge/Git-0B1120?style=for-the-badge&logo=git&logoColor=F05032"/>
-<img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/VS%20Code-0B1120?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC"/>
-</p>
+PostgreSQL · MongoDB · Prisma ORM
 
-### Core Concepts
+**Development Tools & Systems**
 
-`Object-Oriented Programming` • `Web Development` • `Virtualization`
+Git · GitHub · Linux · Windows · VS Code · Postman
 
----
+**Technical Interests**
 
-## 💼 Experience
-
-### 🌐 Web Development Intern — Cognifyz Technologies
-
-**May 2025 – June 2025**
-
-During my internship, I worked on practical web development tasks using
-**HTML and CSS**.
-
-- Built responsive web pages
-- Improved UI components
-- Worked on frontend development tasks
-- Collaborated with team members
-- Strengthened problem-solving and communication skills
+REST APIs · Object-Oriented Programming · Application Architecture · Automation · Virtualization · Local AI Inference
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📱 Academic Portfolio Application
+### 1. SpendWise — Personal Finance Management
+**Status:** In Development
 
-**Flutter • Dart**
+A personal finance application focused on transaction management, spending analytics and intelligent financial workflows.
 
-A mobile application developed to showcase my academic background,
-projects, and achievements through a structured and intuitive interface.
+Exploring automatic transaction capture, smart transaction confirmation and integration between web and mobile applications.
 
-**Highlights**
+**Tech Stack:** Next.js, TypeScript, PostgreSQL, Prisma, Tailwind CSS, Flutter.
 
-- 📚 Academic profile presentation
-- 🚀 Project showcase
-- 🏆 Achievements section
-- 🧭 Smooth navigation
-- 📱 User-friendly mobile interface
-- 🎨 Clean and structured UI
+### 2. Water Reminder — Android Automation
+**Status:** Active Development
 
----
+A native Android application exploring scheduled cellular calls, SMS reminders and reliable background automation.
 
-### 🌐 Personal Portfolio Website
+Development focuses on alarm scheduling, permissions, notifications, system-event recovery and application diagnostics.
 
-**HTML5 • CSS3**
+**Tech Stack:** Android SDK, AlarmManager, Android System APIs.
 
-A responsive personal website created to present my academic background,
-projects, achievements, and professional information.
 
-**Highlights**
+### 4. WanderLust AI — Travel Planning
+**Status:** Internship Project / Frontend Prototype
 
-- 📱 Responsive design
-- 🎨 Clean user interface
-- 💻 Cross-device compatibility
-- 📂 Structured portfolio sections
-- 🌐 Hosted for online access
+An AI-oriented travel planning application designed around destination discovery, personalized itineraries and interactive travel workflows.
 
----
+The existing prototype explores frontend interactions and application navigation, with backend and AI integrations planned for further development.
 
-## 🎓 Education
+**Tech Stack:** React, TypeScript, Tailwind CSS.
 
-| Qualification | Institution | Score |
-|:---|:---|:---:|
-| **B.Tech – Computer Science & Engineering** | Sasi Institute of Technology & Engineering | **8.03 / 10** |
-| **Diploma** | State Board of Technical Education & Training | **71.3%** |
-| **Secondary Education** | Board of Secondary Education – AP | **75.3%** |
+
+## 💼 Internship Experience
+
+- **PurpleLane** — Summer Internship, 2026
+- **SmartBridge / APSCHE** — Google Cloud Generative AI Virtual Internship, 2026
+- **Cognifyz Technologies** — Web Development Intern, May–June 2025
 
 ---
 
-## 📜 Certifications
+## 📜 Certifications & Learning
 
-| Certification | Issued By |
-|:---|:---|
-| **TCS iON Career Edge – Young Professional** | Tata Consultancy Services |
-| **Rapid Mobile App Development Using Flutter** | DigitalEx Solutions |
-| **Unlocking The Power Of JavaScript** | Scaler Academy |
-| **AWS Solutions Architecture Job Simulation** | Forage |
-
----
-
-## 🌱 Currently Learning
-
-<div align="center">
-
-`Java` &nbsp; `Python` &nbsp; `Flutter` &nbsp; `Web Development`
-&nbsp; `Git & GitHub` &nbsp; `Software Engineering`
-
-</div>
+- Database Solutions Expert — Wipro TalentNext
+- Introduction to Internet of Things — NPTEL, IIT Kharagpur (Elite, 76%)
+- Introduction to MongoDB — MongoDB University
+- MongoDB CRUD Operations — MongoDB University
+- MongoDB Indexes — MongoDB University
+- Introduction to Atlas Search — MongoDB University
+- 5-Day AI Agents Intensive Course with Google — Kaggle
+- Basics of Python — Infosys Springboard
+- AWS Solutions Architecture Job Simulation — Forage
 
 ---
 
----
+## 📚 Currently Learning
 
-## 📊 GitHub
-
-<div align="center">
-
-<a href="https://github.com/yaswanth11-B">
-
-<img src="https://img.shields.io/badge/View%20My%20GitHub%20Profile-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=yaswanth11-B&label=PROFILE+VIEWS&color=0F766E&style=for-the-badge"/>
-
-</div>
+- python Programming and Data Structures
+- SQL and Database Design
+- Backend Development and REST APIs
+- Software Testing and Debugging
+- Android Background Execution
+- Local AI Model Integration
 
 ---
 
----
+## 🌐 Connect With Me
 
-## 📌 GitHub
-
-<div align="center">
-
-<a href="https://github.com/yaswanth11-B">
-
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
-
-</a>
-
-</div>
+- **LinkedIn:** [Badireddy Yaswanth](https://linkedin.com/in/badireddy-yaswanth-82799635a)
+- **GitHub:** [yaswanth11-B](https://github.com/yaswanth11-B)
 
 ---
 
-## 📫 Connect With Me
-
-<div align="center">
-
-<a href="mailto:yaswanth.badireddy@sasi.ac.in">
-<img src="https://img.shields.io/badge/Gmail-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/badireddy-yaswanth-82799635">
-<img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/yaswanth11-B">
-<img src="https://img.shields.io/badge/GitHub-0B1120?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-### ✦ Build • Learn • Create • Improve ✦
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,35:0891B2,65:0F766E,100:0B1120&height=130&section=footer"/>
-
-</div>
+*Learning through practical development, experimentation and continuous improvement.*
